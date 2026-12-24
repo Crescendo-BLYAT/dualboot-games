@@ -1,9 +1,34 @@
-🍕All IAPs unlocked, bumped to SDK35 (minSDK 33 - Android 13), and ADDED ABILITY TO BACKUP/RESTORE CUSTOMISATIONS.
+<div align="center">
 
-✨Sharp version is the one with sharpened textures so it'll look crisp on modern hardware.
+# **FULL SUITE of DualBoot Games Live Wallpapers**
 
-🍹Enhanced version further enhance it with modernised intro menu in-line to Christmas HD, RealWeather according to Open-Meteo (will ask for GPS permission), RealWinter/RealSeason according to months and GPS.
+[![Android](https://img.shields.io/badge/Android-13%2B%20(SDK%2035)-3DDC84?logo=android&logoColor=white)](#)
+[![IAPs](https://img.shields.io/badge/IAPs-Unlocked-success)](#)
+[![Backup](https://img.shields.io/badge/Customisations-Backup%20%26%20Restore-blue)](#)
 
-<img width="1920" height="4160" alt="image" src="https://github.com/user-attachments/assets/8c0d4d65-395b-4cfd-8d7f-8b06621d3b61" />
+</div>
 
-All credits to DualBoot Games.
+---
+
+## Core Highlights
+
+- 🍕 **All IAPs Unlocked** — Full access out of the box.
+- 📱 **SDK 35 Target** — Bumped to SDK 35 (`minSDK 33` / Android 13+).
+- 💾 **Backup & Restore** — Added ability to back up and restore your customisations.
+
+## Editions
+
+- ✨ **Sharp** — Sharpened textures so everything looks crisp on modern hardware.
+- 🍹 **Enhanced** — Everything in Sharp, plus a modernised intro menu in line with *Christmas HD*, **RealWeather** via Open-Meteo (requires GPS permission), and **RealWinter / RealSeason** driven by the month and GPS.
+
+## Preview
+
+<div align="center">
+  <img width="1920" height="4160" alt="DualBoot Games live wallpapers preview" src="https://github.com/user-attachments/assets/8c0d4d65-395b-4cfd-8d7f-8b06621d3b61" />
+</div>
+
+---
+
+<div align="center">
+  All credits to <strong>DualBoot Games</strong>.
+</div>
