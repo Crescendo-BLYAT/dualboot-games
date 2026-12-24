@@ -21,6 +21,14 @@
 - ✨ **Sharp** — Sharpened textures so everything looks crisp on modern hardware.
 - 🍹 **Enhanced** — Everything in Sharp, plus a modernised intro menu in line with *Christmas HD*, **RealWeather** via Open-Meteo (requires GPS permission), and **RealWinter / RealSeason** driven by the month and GPS.
 
+## ⭐ New Intro Menu for All
+
+The intro menu page now matches *Christmas HD* on the following apps:
+
+- **Forest HD** (`v1.7.8`)
+- **My Beach HD** (`v2.3`)
+- **Ocean HD** (`v1.8.3`)
+
 ## Preview
 
 <div align="center">
