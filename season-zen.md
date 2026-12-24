@@ -27,3 +27,9 @@ Enhanced with real-season switching based on your GPS location.
 - **Upgrades:** If you update over the current app, your stored choice (probably Spring) stays until you pick **Real Season**.
 - **Other settings:** Spring, Summer, Fall, and Winter still work as fixed choices, and Themes still set their own season.
 - **No Winter in the tropics:** Same rule as Forest. Around Indonesia (~7°S),
+
+---
+
+<div align="center">
+  All credits to <strong>DualBoot Games</strong>.
+</div>
